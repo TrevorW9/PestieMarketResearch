@@ -1,6 +1,5 @@
 # Competitive Analysis
 
-(https://drive.google.com/file/d/1FJFUbQi1O4KGtNJNWs8tRxk4reUTIJD7/view?usp=drivesdk)
 
 ## When to use
 
