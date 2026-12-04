@@ -1,6 +1,6 @@
 # Competitive Analysis
 
-Visual reference: [Approved Competitive Analysis PDF](https://drive.google.com/file/d/1FJFUbQi1O4KGtNJNWs8tRxk4reUTIJD7/view?usp=drivesdk)
+(https://drive.google.com/file/d/1FJFUbQi1O4KGtNJNWs8tRxk4reUTIJD7/view?usp=drivesdk)
 
 ## When to use
 
