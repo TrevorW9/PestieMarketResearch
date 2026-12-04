@@ -1,5 +1,7 @@
 # Pestie Insect Opportunity Brief
 
+
+
 **Purpose:** Start with the insect and the problem households are trying to solve. Decide whether Pestie should improve the Smart Pest Plan, test a new physical product, or do neither. Do not start with a predetermined SKU.
 
 ## Before researching: request the PestIQ screenshot

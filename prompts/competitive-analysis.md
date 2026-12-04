@@ -1,5 +1,7 @@
 # Competitive Analysis
 
+Visual reference: [Approved Competitive Analysis PDF](https://drive.google.com/file/d/1FJFUbQi1O4KGtNJNWs8tRxk4reUTIJD7/view?usp=drivesdk)
+
 ## When to use
 
 Use this workflow whenever Trevor asks for a competitive analysis, a competitor comparison, or a review of market positioning and feature gaps for a physical Pestie product. Professional services can be included as substitutes or complements where relevant. Follow it alongside the current Pestie Market Research Agent Operating Brief.
