@@ -178,3 +178,49 @@ Use this pattern once per meaningful section, not as repetitive boilerplate afte
 3. **Full read:** Can they independently audit assumptions, calculations, limitations, counterevidence, methodology and cited sources and challenge the recommendation?
 
 Run this test after the PDF is rendered, in addition to the existing technical verification. Inspect legibility, table padding/wrapping, intentional page breaks, links/bookmarks, correct logo proportions, and consistent evidence IDs. Revise until it reads like a coherent investigation rather than a stack of disconnected research notes. Do not extend the document just to satisfy a formatting checklist.
+
+## 10. Research completeness and final-deliverable quality gates
+
+### Complete the investigation before producing the final report
+
+For comprehensive market research assignments, evaluate research completeness before drafting the executive narrative. Check all applicable areas:
+
+- Customer problems and purchasing behaviors.
+- Materially different product categories and solution formats.
+- Exact-product comparisons: specifications, dated prices, claims, and documented performance.
+- Customer reviews across relevant retailers and public discussions, with transparent sampling methods and limitations.
+- Professional workflows and realistic DIY substitution.
+- Technical, regulatory, manufacturing, and sourcing feasibility.
+- Defensible market sizing, concept-level economics, and regional seasonality.
+- Contradictory evidence, limits, and reasons to reject leading opportunities.
+
+Do not treat a brief search, a few anecdotes, or the absence of immediately available information as sufficient investigation for a comprehensive assignment. Pursue accessible evidence until the material decision questions have been adequately investigated. Where evidence is inaccessible or unreliable, identify what was attempted, the decision impact, and the evidence needed to resolve the gap. Do not invent data, pad pages, or portray illustrative scenarios as observed results.
+
+### Require evidence depth before synthesis
+
+Before writing the report, check that each consequential conclusion and ranking has support proportionate to its importance. Prioritize further research where missing evidence could reverse opportunity rankings, economic feasibility, or product recommendations. Never quietly replace a requested comprehensive study with a short preliminary memo. If essential gaps remain after reasonable investigation, clearly label the work provisional, explain why, and restrict the recommendation accordingly. The requirement is substantive depth, not a fixed number of sources, reviews, pages, or visuals.
+
+### Verify visual communication quality
+
+After rendering the PDF, inspect whether the presentation makes the evidence easier to understand:
+
+- Use purposeful visuals when warranted: exact-product images or comparisons, workflows, defensible market funnels, seasonality, and economic sensitivity charts.
+- Avoid repetitive text-heavy pages and nearly identical tables; avoid decorative or unsupported graphics.
+- Use authentic imagery only when relevant and with appropriate source/rights.
+- Apply the current PestieBrand logo, typography, colors, and visual hierarchy where assets are available; disclose necessary substitutions rather than implying brand approval.
+- Check page balance, table padding and wraps, legibility, whitespace, page breaks, links, bookmarks, and navigation.
+- Keep the executive narrative coherent and the appendix detailed and auditable.
+
+### Final acceptance check
+
+Before delivery confirm:
+
+1. Material questions that could change Pestie's decision were investigated, or explicitly marked unresolved with reasons.
+2. Conclusions and rankings are backed by traceable evidence and transparent assumptions.
+3. The opening pages communicate the opportunity, recommendation, alternatives, evidence, and pivotal uncertainties.
+4. Consequential findings distinguish findings, implications for Pestie, and what remains to prove.
+5. The finished report passes the 30-second, 5-minute, and full-read tests.
+6. Visuals, navigation, and branding are legible, professional, and useful after rendering.
+7. Material research limits remain visible; a formatted document is not evidence of comprehensive completion.
+
+Apply Section 10 together with Sections 1-9, the operating brief, relevant specialized prompts, and current PestieBrand sources. Do not override existing business controls, hard gates, or approval boundaries.
