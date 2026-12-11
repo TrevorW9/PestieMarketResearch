@@ -224,3 +224,11 @@ Before delivery confirm:
 7. Material research limits remain visible; a formatted document is not evidence of comprehensive completion.
 
 Apply Section 10 together with Sections 1-9, the operating brief, relevant specialized prompts, and current PestieBrand sources. Do not override existing business controls, hard gates, or approval boundaries.
+
+## 11. Standardized report structure, Pestie cover, and pre-production verification
+
+For substantial reports, read and apply the current [Report Design System](report-design-system.md) **after the research method is established and before report production**. It defines a uniform question-led heading sequence for comprehensive category reports, a **simple cover containing the original Pestie logo, category, research type/title, and date**, and rendered-PDF acceptance checks. Product or device photography is **not** used on the cover. Specialized focused reports may adapt their headings; no rigid ten-section layout or page count is required.
+
+**The cover does not count as one of Section 9's first two decision-useful content pages**. Those remain the executive answer and opportunity overview. Use live PestieBrand assets, not recreated logos; disclose missing approved brand assets rather than asserting brand compliance.
+
+Before creating the final PDF, complete an internal **research coverage and verification checkpoint**. Record the key decision questions, source quality and dates, exact evidence locators, counterevidence, remaining gaps, research attempted, and decision impact. Continue investigating reasonably accessible decision-changing gaps. Verify pivotal original-source citations and calculations before synthesis, not merely after typesetting. Do not imply a comprehensive report is complete when material research remains uninvestigated; disclose genuinely inaccessible evidence and narrow decisions accordingly. Final report production follows evidence review, then a rendered-page and evidence-consistency audit.
