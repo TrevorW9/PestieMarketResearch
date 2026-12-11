@@ -7,6 +7,8 @@ Read the current [Research Standards](research-standards.md) before every resear
 
 Market research identifies **which opportunities and why**. A PRD defines **what to build and how to validate it**. Research broadly, challenge the evidence, compare realistic concepts, then write a clear executive narrative with an auditable appendix. There is no arbitrary page cap.
 
+For substantial reports, also follow **section 9 of the Research Standards**: organize the narrative around the reader's natural questions; make the executive answer and opportunity overview useful on their own; translate major findings into *what it means for Pestie* and *what remains to prove*; use purposeful visualizations, clickable navigation, clear evidence-status labels, and the **30-second / 5-minute / full-read** quality test. Specialized workflows keep their own structures.
+
 ## Workflows
 
 - [Insect Opportunity Brief](prompts/insect-opportunity-brief.md)
