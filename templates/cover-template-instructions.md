@@ -1,8 +1,8 @@
 # Pestie Cover — Reusable Master
 
-**Status: layout approved in principle; final brand approval pending verified font embedding.**
+**Status: repeatability test passed with user-supplied official fonts on December 11, 2026.** Future output still requires per-file font verification and authorized font access.
 
-The authoritative editable layout master is [cover-template.html](cover-template.html). A strict programmatic alternative, [render-cover.py](render-cover.py), requires the actual licensed font files and verifies embedding before output is accepted. The layout preserves the reviewed, clean, white, letter-size cover: official vector Pestie logo at the upper left; small uppercase category; large dark-green report title; research type below; thin divider and date near the bottom. No photographs or decorative imagery.
+The editable layout specification is [cover-template.html](cover-template.html). The **tested PDF production renderer** is [render-cover.py](render-cover.py), which uses WeasyPrint to embed CFF/OpenType Tiempos and TrueType Neue Haas fonts, and checks the resulting PDF with pdffonts. The layout preserves the reviewed, clean, white, letter-size cover: official vector Pestie logo at the upper left; small uppercase category; large dark-green report title; research type below; thin divider and date near the bottom. No photographs or decorative imagery.
 
 ## Required variable fields
 - `PEST_CATEGORY` — e.g. Outdoor Flies, Rodents.
@@ -32,3 +32,7 @@ The authoritative editable layout master is [cover-template.html](cover-template
 - [Live PestieBrand instructions](https://github.com/TrevorW9/PestieBrand/blob/main/chatgpt-brand-instructions.md)
 
 This template is a repeatable design specification, not permission to publish reports without the research completeness gates.
+
+## Verified December 11, 2026
+
+Two one-page covers (Outdoor Fly Control and Rodent Control) rendered successfully with the official original SVG and user-provided Tiempos Headline Black, Neue Haas Unica Pro Regular, and Neue Haas Unica Pro Bold. PDF font inspection confirmed three embedded subsets. The PDF subset metadata displayed `Tiempos-Heavy` and `Unica` variants, which is why the original source font identity must also be checked. Licensed full font files remain outside this public repository. Do not copy font files or embed a reference PDF in the public repo without authorization for redistribution.
