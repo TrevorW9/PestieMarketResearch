@@ -20,7 +20,7 @@ The cover is unnumbered front matter and **does not count toward** the opening t
 
 For substantial report covers, use the [editable cover master](templates/cover-template.html) and its [rendering and verification instructions](templates/cover-template-instructions.md). Preserve the master layout and change only category, title, research type, date, and optional approved status/version fields. Do not improvise an alternate cover for each product.
 
-**The layout has been accepted in principle, but the reference is not yet final brand-approved** until the official Tiempos Headline Black and Neue Haas Unica Pro faces have been loaded and confirmed embedded in the exported PDF. Never silently fall back to Times/Helvetica, recreate the logo, or claim that a visually similar layout is verified branding. Keep licensed font assets outside this research repository.
+**The official-font cover was successfully rendered and font-checked on December 11, 2026.** Future report PDFs must still pass the same per-output embedding and logo checks; licensed fonts are not stored in this public repository. Never silently fall back to Times/Helvetica, recreate the logo, or claim that a visually similar layout is verified branding. Keep licensed font assets outside this research repository.
 
 ## 2. Uniform question-led headings for full category opportunity reports
 
