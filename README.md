@@ -9,7 +9,7 @@ Market research identifies **which opportunities and why**. A PRD defines **what
 
 For substantial reports, follow **Sections 9-11 of the Research Standards**: organize the narrative around the reader's natural questions; make the executive answer and opportunity overview useful on their own; translate major findings into *what it means for Pestie* and *what remains to prove*; investigate accessible evidence thoroughly before synthesis; run research-completeness and evidence-depth gates; use purposeful visualizations, clickable navigation, clear evidence-status labels, and the **30-second / 5-minute / full-read** quality test after rendering the PDF. Distinguish a preliminary memo from a comprehensive assessment. Specialized workflows keep their own structures.
 
-Read the [Report Design System](report-design-system.md) before producing substantial reports: it sets the standard question-led headings, a simple logo/category/research-type/date cover (no product imagery), and a research-verification checkpoint before PDF creation. The cover is separate from the first two decision-useful content pages.
+Read the [Report Design System](report-design-system.md) and [reusable cover master](templates/cover-template.html) with [instructions](templates/cover-template-instructions.md) before producing substantial reports: it sets the standard question-led headings, a simple logo/category/research-type/date cover (no product imagery), and a research-verification checkpoint before PDF creation. The cover is separate from the first two decision-useful content pages.
 
 ## Workflows
 
