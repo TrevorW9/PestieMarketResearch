@@ -119,3 +119,62 @@ Before delivery, verify:
 - Ranked opportunities reflect feasibility and concept-level economics; unmet gates remain explicit.
 - The narrative is readable without the appendix, and the appendix makes material findings auditable.
 - The research-to-PRD handoff preserves evidence IDs and open questions without implying approval.
+
+## 9. Make reports easy to follow, navigate, and reuse
+
+Approved presentation and reader-experience update: December 11, 2026. Apply this section to substantial market-research reports and adapt its depth to focused deliverables. **Presentation improves access to evidence; it never substitutes for evidence.** A competitive analysis, sizing exercise, Insect Opportunity Brief, and PRD retain their specialized workflows and need not share an identical layout.
+
+### Lead the reader through the questions they would naturally ask
+
+For a full category report, prefer this logical sequence, adapting or merging sections when the topic warrants it:
+
+1. **What is the opportunity?** One-page conclusion, category boundaries, decision status (Validate / Hold / Pass), confidence, and the pivotal unknown.
+2. **Whose problem is this and when does it occur?** Customer circumstances, urgency, frequency, and existing behaviors.
+3. **How is it solved today?** DIY, professional, low-cost, free, and no-action alternatives; distinguish materially different customer outcomes.
+4. **Which actual products and providers compete?** Exact offerings, technical differentiators, price, documented capabilities, and limitations.
+5. **What are customers experiencing?** Balanced, sampled and auditable positive/negative review themes, including denominator and sample limitations.
+6. **What works, and under which conditions?** Independent evidence, manufacturer claims, field constraints, professional workflows, regulatory restrictions, and counterevidence.
+7. **How large and accessible is the opportunity?** Distinct market funnel stages, timing/seasonality, purchase frequency, and uncertainty.
+8. **Where could Pestie create meaningful value?** Specific, provisional concepts linked to a customer problem and the evidence needed.
+9. **Can the concepts work commercially?** Format-specific economics, supply/manufacturing feasibility, and the assumptions that reverse the decision.
+10. **What should Pestie do next?** Evidence-supported opportunity comparison, strongest objection to the leader, status and bounded next decision.
+
+This is a **question-led reading arc, not a rigid ten-section mandate**. Every section should answer a genuine reader question, build on what preceded it, and point toward the next decision-relevant question. Don't force padding or duplicate the summary.
+
+### Make the opening two pages independently useful
+
+- **Page 1, executive answer:** state category/opportunity, short plain-English thesis, current recommendation(s), confidence, strongest evidence, and largest uncertainty. Show no more than a few decisive findings. Make source-backed claims traceable.
+- **Page 2, opportunity overview:** concise comparison or scorecard of leading formats/concepts, the reason each advanced or did not, main gates, and an easy path to supporting sections. A scorecard is qualitative when numerical scores are not warranted. Treat Validate/Hold/Pass as research decisions, not commercialization authority.
+- For shorter formats, combine these into one opening page rather than forcing two.
+
+### Give findings a consistent decision translation
+
+For each consequential research section, briefly distinguish:
+
+- **Finding:** what evidence shows (with source, scope and limitations).
+- **What it means for Pestie:** the implication for product selection, differentiation, process or economics.
+- **What remains to prove:** the decisive unresolved hypothesis, evidence gap or gate.
+
+Use this pattern once per meaningful section, not as repetitive boilerplate after every paragraph. Do not transform a hypothetical complaint into a verified need or a research idea into a committed PRD requirement.
+
+### Use visuals to clarify, not decorate
+
+- Use **tables** for exact SKU/feature comparisons, multi-attribute contrasts, and auditable figures.
+- Use **funnel diagrams** for TAM/SAM/SOM denominators, **decision journeys or process flows** for customer/professional workflows, **simple charts** for regional seasonality and sensitivity, and **opportunity positioning charts** only when underlying factors and confidence can be explained.
+- Use authentic product/equipment images only when they clarify categories or physical differences and when rights/source are suitable. Do not invent visual evidence or let an illustrative chart imply precision.
+- Avoid a long run of nearly identical grids. Prefer strong typographic hierarchy, readable whitespace, restrained Pestie colors, minimal decoration and purposeful image placement. Follow live PestieBrand files for fonts, logo and actual layout decisions.
+
+### Navigation and evidence traceability
+
+- Include a clickable contents page or compact navigation when length warrants it; add PDF bookmarks/section numbering when the authoring workflow supports them.
+- Link top-level conclusions and opportunity comparisons to evidence IDs, detailed tables and source records. Use direct, working citations and dates; separate **verified fact**, **manufacturer claim**, **independent study**, **customer observation**, **assumption**, **inference**, and **unknown** where confusion matters.
+- Keep the main story readable independently. Move full review sample records, product-label details, calculation workings, dates, source locators, and methodological caveats to a clearly indexed appendix while retaining decision-changing caveats in the main text.
+- Check for cross-section contradictions (especially sample counts, product concentrations, time windows, price dates, scope, and recommendation status). The executive summary, body and appendix must reconcile exactly.
+
+### Apply a three-level reading test to the finished report
+
+1. **30 seconds:** Can a new reader identify the opportunity, recommendation, and biggest uncertainty?
+2. **5 minutes:** Can they understand the alternatives, core evidence, commercial/technical tradeoffs, and why some opportunities outrank others?
+3. **Full read:** Can they independently audit assumptions, calculations, limitations, counterevidence, methodology and cited sources and challenge the recommendation?
+
+Run this test after the PDF is rendered, in addition to the existing technical verification. Inspect legibility, table padding/wrapping, intentional page breaks, links/bookmarks, correct logo proportions, and consistent evidence IDs. Revise until it reads like a coherent investigation rather than a stack of disconnected research notes. Do not extend the document just to satisfy a formatting checklist.
