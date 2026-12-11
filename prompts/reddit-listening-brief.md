@@ -1,5 +1,7 @@
 # Pestie Reddit Listening Brief
 
+Before each run or revision, read the current [Research Standards](../research-standards.md) alongside the operating brief and this workflow. Apply the standards at the requested scope; preserve the specialized intake, evidence, privacy, and decision controls below. Research identifies which opportunities and why; detailed build requirements belong in a PRD.
+
 **Purpose:** Find recurring pest problems, practical questions, complaints about existing options, and products or approaches people recommend. Use findings to prioritize what Pestie should investigate, improve, or explain. This is a public conversation scan, not a prevalence study or an efficacy review.
 
 ## 1. Scope the scan

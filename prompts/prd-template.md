@@ -1,5 +1,7 @@
 # Pestie Product Requirements Document
 
+Before drafting or revising, read the current [Research Standards](../research-standards.md), especially the research-to-PRD boundary and evidence handoff. Market research identifies which opportunities and why; this PRD defines what to build, how it should work, and how success will be validated. Preserve the approval and source requirements below.
+
 Use this template for physical Pestie products, kits, hardware, consumables, and refills. Create a new PRD or a clearly identified revision; do not overwrite an approved PRD without direction.
 
 ## 1. Intake and source check

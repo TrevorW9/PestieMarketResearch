@@ -1,2 +1,22 @@
 # PestieMarketResearch
 All things Pestie Market Research
+
+## Start here for every assignment
+
+Read the current [Research Standards](research-standards.md) before every research run or revision, alongside the current **Pestie Market Research Agent | Operating Brief** and relevant approved business records. The standards are the permanent repository reference for Trevor's December 11, 2026 research-method update; they supplement existing business controls rather than replace the operating brief.
+
+Market research identifies **which opportunities and why**. A PRD defines **what to build and how to validate it**. Research broadly, challenge the evidence, compare realistic concepts, then write a clear executive narrative with an auditable appendix. There is no arbitrary page cap.
+
+## Workflows
+
+- [Insect Opportunity Brief](prompts/insect-opportunity-brief.md)
+- [Competitive Analysis](prompts/competitive-analysis.md)
+- [Market Sizing: TAM, SAM, and SOM](prompts/market-sizing.md)
+- [Reddit Listening Brief](prompts/reddit-listening-brief.md)
+- [Product Requirements Document](prompts/prd-template.md)
+
+Use the relevant workflow at the requested scope. Read live [PestieBrand instructions](https://github.com/TrevorW9/PestieBrand/blob/main/chatgpt-brand-instructions.md) for branded output. Keep private research, customer records, supplier quotes, and internal product decisions out of this public repository.
+
+## Maintenance
+
+Keep shared methodology in `research-standards.md` and link to it from each workflow. Preserve specialized prompt instructions and record approved changes in Git history. Future updates should check the operating brief and affected prompts for conflicts; do not rely on chat memory or imply that a repository edit also changed separately configured agent settings.

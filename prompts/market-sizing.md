@@ -1,5 +1,7 @@
 # Market Sizing: TAM, SAM, and SOM
 
+Before each run or revision, read the current [Research Standards](../research-standards.md) alongside the operating brief and this workflow. Apply the standards at the requested scope; preserve the specialized intake, evidence, privacy, and decision controls below. Research identifies which opportunities and why; detailed build requirements belong in a PRD.
+
 ## When to use
 
 Use this workflow whenever Trevor asks to calculate, estimate, or size the market for a physical Pestie product. Use it alongside the current Pestie Market Research Agent Operating Brief.
@@ -26,6 +28,19 @@ Use this workflow whenever Trevor asks to calculate, estimate, or size the marke
 - Compare direct competitors and substitutes. Explain how price, availability, channel, or differentiation affects what Pestie could realistically capture.
 - Estimate year-one units from reachable eligible buyers × conversion or attach rate × units per order, capped by realistic capacity. Distinguish units from orders and cap sales by feasible inventory, production, and fulfillment. Deduplicate overlapping channels. Multiply by net price to show revenue. If actual Pestie reach is unknown, model per 10,000 eligible offers and label it illustrative, not a Pestie forecast.
 - Report implied market share against the matching SAM measure and explain the assumptions supporting it. If a growth timeline is useful, show how reach, conversion, distribution, or capacity would have to change in later years; do not assume share grows automatically.
+
+
+## Separate demand drivers and regional seasonality
+
+Apply these refinements to the TAM/SAM/SOM calculations above; retain their units, channel deduplication, capacity caps, and illustrative-cohort safeguards.
+
+- Show the household or buyer funnel explicitly: meaningful pest need → suitable treatment area/use setting → willingness and ability to DIY → category purchasing → annual purchases and seasonal spending. For each factor give the population/base, source/date, measured versus assumed status, and uncertainty. Do not collapse need and purchase propensity into one percentage.
+- State which stages define TAM and which narrow SAM. If TAM measures potential eligible need, report evidenced purchasing demand separately; if it models current buyers, include adoption explicitly. Do not describe either as measured sales without a sales source. Apply each conditional factor once and skip factors already embedded in the starting population.
+- For example, when estimating annual purchasing demand: buyers = households × share with qualifying need × suitable-area share among those households × DIY share among suitable households × purchasing share among that DIY group. Annual units = buyers × purchases per buyer × units per purchase. Revenue = annual units × net price per unit. These are model relationships, not default percentages; adapt to the actual scope and evidence.
+- Separate unique buyers, treatments, orders, packs, hardware, and refills. A treatment interval does not establish purchase frequency: account for usable quantity per pack, existing equipment, leftover supply, and evidence of replenishment. Do not add overlapping concepts or professional service revenue into a DIY total.
+- Build regional estimates when season length, climate, suitability, or restrictions materially differ. Show purchase windows, active months, treatment/replenishment assumptions, and annual spend by region; sum non-overlapping regional populations. Avoid extrapolating peak-season demand across twelve months or applying one region's behavior nationally.
+- Use documented purchasing, repeat behavior, and willingness-to-pay evidence where available. Treat prevalence, search interest, review counts, and listings as context or proxies with limits. Show the effect of uncertain adoption, frequency, price, and season length in low/base/high scenarios; use coherent assumptions and identify which input most changes the decision.
+- Define realistic product concepts before interpreting revenue or economics. Use the [Research Standards](../research-standards.md) for concept-level costs and ranked opportunities. A sizing-only request can stop at an explicitly limited sizing conclusion; market size alone does not select a concept or justify development.
 
 ## Deliverable and quality checks
 

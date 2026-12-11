@@ -1,5 +1,7 @@
 # Competitive Analysis
 
+Before each run or revision, read the current [Research Standards](../research-standards.md) alongside the operating brief and this workflow. Apply the standards at the requested scope; preserve the specialized intake, evidence, privacy, and decision controls below. Research identifies which opportunities and why; detailed build requirements belong in a PRD.
+
 
 ## When to use
 

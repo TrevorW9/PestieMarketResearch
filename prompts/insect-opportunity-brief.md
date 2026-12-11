@@ -1,5 +1,7 @@
 # Pestie Insect Opportunity Brief
 
+Before each run or revision, read the current [Research Standards](../research-standards.md) alongside the operating brief and this workflow. Apply the standards at the requested scope; preserve the specialized intake, evidence, privacy, and decision controls below. Research identifies which opportunities and why; detailed build requirements belong in a PRD.
+
 
 
 **Purpose:** Start with the insect and the problem households are trying to solve. Decide whether Pestie should improve the Smart Pest Plan, test a new physical product, or do neither. Do not start with a predetermined SKU.
