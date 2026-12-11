@@ -2,7 +2,7 @@
 
 **Status: layout approved in principle; final brand approval pending verified font embedding.**
 
-The authoritative editable master is [cover-template.html](cover-template.html). The layout preserves the reviewed, clean, white, letter-size cover: official vector Pestie logo at the upper left; small uppercase category; large dark-green report title; research type below; thin divider and date near the bottom. No photographs or decorative imagery.
+The authoritative editable layout master is [cover-template.html](cover-template.html). A strict programmatic alternative, [render-cover.py](render-cover.py), requires the actual licensed font files and verifies embedding before output is accepted. The layout preserves the reviewed, clean, white, letter-size cover: official vector Pestie logo at the upper left; small uppercase category; large dark-green report title; research type below; thin divider and date near the bottom. No photographs or decorative imagery.
 
 ## Required variable fields
 - `PEST_CATEGORY` — e.g. Outdoor Flies, Rodents.
