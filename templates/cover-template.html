@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{{REPORT_TITLE}} | {{RESEARCH_TYPE}} | Pestie</title>
+<style>
+/*
+Approved typography must be loaded from authorized, locally available licensed fonts.
+The renderer must resolve these named families, inspect PDF embedded fonts, and fail
+brand approval when font embedding cannot be confirmed.
+Do not use browser fallback output as final brand-approved artwork.
+*/
+@page { size: letter; margin: 0; }
+@font-face { font-family: "Pestie Display"; src: url("{{TIEMPOS_HEADLINE_BLACK_LOCAL_URL}}") format("opentype"); font-weight: 900; }
+@font-face { font-family: "Pestie Body"; src: url("{{NEUE_HAAS_UNICA_PRO_REGULAR_LOCAL_URL}}") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Pestie Body"; src: url("{{NEUE_HAAS_UNICA_PRO_BOLD_LOCAL_URL}}") format("truetype"); font-weight: 700; }
+* {box-sizing:border-box}
+html,body{padding:0;margin:0;background:#fff}
+.cover { position:relative; width:8.5in; height:11in; background:#fff; color:#333; overflow:hidden; }
+.logo {position:absolute;left:67pt;top:107pt;width:134pt;height:auto}
+.category {position:absolute;left:67pt;top:313pt;color:#008060;font:700 11pt "Pestie Body",sans-serif;letter-spacing:.035em;text-transform:uppercase}
+.report-title {position:absolute;left:65pt;top:377pt;width:470pt;color:#004C40;font:900 43pt/1.18 "Pestie Display",serif;overflow-wrap:break-word}
+.research-type {position:absolute;left:67pt;top:483pt;color:#333;font:400 15pt/1.5 "Pestie Body",sans-serif}
+.rule {position:absolute;left:67pt;right:67pt;bottom:137pt;height:.8pt;background:#D9E4E0}
+.date {position:absolute;left:67pt;bottom:108pt;color:#333;font:400 11pt "Pestie Body",sans-serif}
+</style>
+</head>
+<body><main class="cover">
+  <!-- Original Pestie brand asset; do not trace, alter the viewBox, recolor, or recreate it. -->
+  <img class="logo" src="{{OFFICIAL_PESTIE_SVG_LOCAL_URL}}" alt="Pestie"/>
+  <div class="category">{{PEST_CATEGORY}}</div>
+  <div class="report-title">{{REPORT_TITLE}}</div>
+  <div class="research-type">{{RESEARCH_TYPE}}</div>
+  <div class="rule"></div>
+  <div class="date">{{PUBLICATION_DATE}}</div>
+</main></body></html>
