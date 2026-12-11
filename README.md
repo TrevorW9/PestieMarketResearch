@@ -7,7 +7,7 @@ Read the current [Research Standards](research-standards.md) before every resear
 
 Market research identifies **which opportunities and why**. A PRD defines **what to build and how to validate it**. Research broadly, challenge the evidence, compare realistic concepts, then write a clear executive narrative with an auditable appendix. There is no arbitrary page cap.
 
-For substantial reports, also follow **section 9 of the Research Standards**: organize the narrative around the reader's natural questions; make the executive answer and opportunity overview useful on their own; translate major findings into *what it means for Pestie* and *what remains to prove*; use purposeful visualizations, clickable navigation, clear evidence-status labels, and the **30-second / 5-minute / full-read** quality test. Specialized workflows keep their own structures.
+For substantial reports, follow **Sections 9 and 10 of the Research Standards**: organize the narrative around the reader's natural questions; make the executive answer and opportunity overview useful on their own; translate major findings into *what it means for Pestie* and *what remains to prove*; investigate accessible evidence thoroughly before synthesis; run research-completeness and evidence-depth gates; use purposeful visualizations, clickable navigation, clear evidence-status labels, and the **30-second / 5-minute / full-read** quality test after rendering the PDF. Distinguish a preliminary memo from a comprehensive assessment. Specialized workflows keep their own structures.
 
 ## Workflows
 
@@ -16,6 +16,8 @@ For substantial reports, also follow **section 9 of the Research Standards**: or
 - [Market Sizing: TAM, SAM, and SOM](prompts/market-sizing.md)
 - [Reddit Listening Brief](prompts/reddit-listening-brief.md)
 - [Product Requirements Document](prompts/prd-template.md)
+- [Agent startup instruction (copy into separately configured agent)](prompts/agent-startup-instructions.md)
+- [Outdoor Fly controlled quality rerun](prompts/outdoor-fly-quality-rerun.md)
 
 Use the relevant workflow at the requested scope. Read live [PestieBrand instructions](https://github.com/TrevorW9/PestieBrand/blob/main/chatgpt-brand-instructions.md) for branded output. Keep private research, customer records, supplier quotes, and internal product decisions out of this public repository.
 
