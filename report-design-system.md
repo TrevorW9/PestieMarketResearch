@@ -41,6 +41,25 @@ Use an executive answer followed by a concise opportunity comparison as the open
 
 For each consequential section, give the finding, its implication for Pestie, and the remaining decisive question or proof point. Maintain stable evidence IDs and direct links to details.
 
+### Required opportunity-comparison scorecard on the second content page
+
+For comprehensive category or product-opportunity assessments, the **second content page** (immediately after the executive answer, excluding the cover) must present a **side-by-side opportunity comparison**, preferably a concise table or scorecard. Do not substitute separate paragraphs or unrelated option cards when the alternatives can be compared meaningfully. The reader should be able to scan across options and see why each advances, holds, or passes.
+
+Use a consistent question-led page heading: **Which opportunities should Pestie prioritize?** You may add a clarifying subtitle naming the category. The table must use parallel fields for each serious candidate:
+
+- **Solution / customer job:** specific format or no-new-SKU alternative and the problem it addresses.
+- **Evidence-backed value / differentiation:** what could make it useful relative to an identifiable existing option; cite key evidence IDs.
+- **Critical commercial and technical tradeoffs:** include economic, delivery, feasibility and regulatory constraints material to the comparison, without implying unverified precision.
+- **Research decision:** Validate / Hold / Pass **and confidence**, or explicitly *Unranked / evidence insufficient* when the evidence does not justify a status.
+- **What remains to prove / next gate:** the pivotal test, missing input, or decision-changing objection.
+
+Keep rows comparable and concise, with the leading options and a no-new-SKU alternative where applicable. Include the **strongest objection to the leading option** and identify where supporting evidence appears in the body/appendix. Use qualitative status rather than fabricated numeric scores; preserve the Operating Brief's scoring weights and hard gates when scoring is actually warranted. A research status does not authorize development, testing, regulatory claims, or launch.
+
+**Page-fit and accessibility gate:** readable type, meaningful column widths, wrapped text, sufficient cell padding, and a table that remains legible when viewed at normal PDF size. If the comparison cannot be legibly fitted, prioritize the decisive columns on this page and link to a fuller matrix later in the report; never shrink text excessively or hide important caveats. Maintain the full ten-question narrative in the rest of the report as appropriate, without repeating the scorecard verbatim.
+
+**Focused-report exception:** a standalone market-sizing report, review scan, PRD, or other narrow deliverable should retain its own specialized workflow and is not required to invent competing opportunity concepts. Use an analogous comparison only when multiple choices are actually being evaluated.
+
+
 ## 3. Evidence-completeness checkpoint before report production
 
 **Research first, report second.** Before producing the final narrative, create and check an internal coverage matrix with: decision question, evidence collected (exact locator/date), evidence class, quality/relevance and limitations, counterevidence, material unresolved gap, research avenues attempted, and decision impact.
